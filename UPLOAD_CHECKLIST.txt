@@ -1,0 +1,15 @@
+✅ VIGTIG: Når du uploader til GitHub, sørg for at uploade:
+
+1. index.html
+2. styles.css
+3. script.js
+4. vercel.json
+5. README.md
+6. .gitignore
+7. HELE images/ MAPPEN (inkl. alle PNG filer)
+
+Billeder i images/ mappen:
+- Hundested_Cykler_logo_design-removebg-preview.png
+- Hundested Cykler logo design.png
+
+Filstien i HTML: images/Hundested_Cykler_logo_design-removebg-preview.png

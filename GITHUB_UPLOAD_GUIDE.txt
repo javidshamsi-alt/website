@@ -1,0 +1,37 @@
+⚠️ VIGTIG GUIDE TIL GITHUB UPLOAD:
+
+1. Gå til dit GitHub repository
+
+2. Upload ALLE disse filer (en ad gangen eller hele mappen):
+
+   ✅ index.html
+   ✅ styles.css
+   ✅ script.js
+   ✅ vercel.json
+   ✅ README.md
+   ✅ .gitignore
+
+3. Opret en NY MAPPE kaldet "images" på GitHub:
+   - Klik på "Add file" → "Create new file"
+   - Skriv: images/.gitkeep (eller bare "images/" og tilføj en fil)
+   - ELLER: Upload hele images/ mappen direkte
+
+4. Upload LOGO filen til images/ mappen:
+   ✅ images/Hundested_Cykler_logo_design-removebg-preview.png
+   ✅ images/Hundested Cykler logo design.png
+
+5. TJEK at filstrukturen på GitHub ser sådan ud:
+   Website/
+   ├── index.html
+   ├── styles.css
+   ├── script.js
+   ├── vercel.json
+   ├── images/
+   │   └── Hundested_Cykler_logo_design-removebg-preview.png
+
+6. Efter upload, deploy på Vercel igen!
+
+PROBLEM: Hvis logoet stadig ikke virker, prøv at:
+- Tjek browser console (F12 → Console) for fejl
+- Tjek at filen faktisk er på GitHub under images/ mappen
+- Hard refresh browseren (Cmd+Shift+R)

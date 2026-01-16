@@ -1,0 +1,26 @@
+INSTRUKTIONER TIL GITHUB UPLOAD:
+
+1. Gå til https://github.com og log ind
+2. Klik på "+" øverst til højre → "New repository"
+3. Giv det et navn (fx "hundested-cykler")
+4. Vælg "Public" eller "Private"
+5. IKKE vælg "Initialize with README" (vi har allerede filer)
+6. Klik "Create repository"
+
+7. På den næste side, vælg "uploading an existing file"
+8. Drag & drop alle filer fra denne mappe:
+   - index.html
+   - styles.css
+   - script.js
+   - vercel.json
+   - README.md
+   - .gitignore
+   - images/ mappen (hele mappen)
+
+9. Skriv commit message: "Initial commit"
+10. Klik "Commit changes"
+
+11. Gå til Vercel.com → Add New Project → Vælg dit GitHub repository
+12. Klik Deploy!
+
+Filerne er klar i denne mappe!
